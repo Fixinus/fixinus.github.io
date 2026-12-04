@@ -1333,19 +1333,6 @@ footer a,
   cursor: pointer;
 }
 
-/* --- Notice pop-up --- */
-
-.modal-content-notice {
-  max-width: 26rem;
-  padding: 2.5rem 2rem 2rem;
-  text-align: center;
-}
-
-.modal-content-notice p {
-  margin: 0.75rem 0 0;
-  line-height: 1.5;
-}
-
 /* Make the footer "Warranty" button look like a text link */
 .footer-link-button {
   background: none;
